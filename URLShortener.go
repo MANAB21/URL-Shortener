@@ -98,14 +98,14 @@ func ShortURLHandler(w http.ResponseWriter, r *http.Request) {
 	resp := struct {
 		ShortURL string `json:"short_url"`
 	}{
-		ShortURL: "/redirect/" + shortID,
+		ShortURL: "/Manlynk/" + shortID,
 	}
 
 	w.Header().Set("Content-Type", "application/json")
 	json.NewEncoder(w).Encode(resp)
 }
 
-// Redirect /redirect/{id} to original URL
+// Redirect {id} to original URL
 func RedirectHandler(w http.ResponseWriter, r *http.Request) {
 	id := r.URL.Path[len("/redirect/"):]
 	if id == "" {
@@ -126,6 +126,8 @@ func main() {
 	// Serve CSS and any other static files from URL_SHORTENER folder
 	fs := http.FileServer(http.Dir(baseFolder))
 	http.Handle("/style.css", fs)
+    http.Handle("/manlynk-icon.svg", fs)
+    http.Handle("/Manlynk-logo.png", fs)
 
 	// Routes
 	http.HandleFunc("/", RootPageURL)
