@@ -1,7 +1,8 @@
 # 🚀 URL_SHORTENER
 
 **Turn long URLs into short, shareable links in seconds!**  
-Built with **Go** for the backend and **HTML/CSS** for a sleek, responsive frontend. Perfect for learning full-stack development or adding a practical project to your portfolio.  
+Built with **Go** for the backend and **HTML/CSS** for a sleek, responsive frontend. 
+Perfect for learning development or adding a practical project to your portfolio.  
 
 ---
 
@@ -19,9 +20,13 @@ Built with **Go** for the backend and **HTML/CSS** for a sleek, responsive front
 ---
 
 ## ⚡ How It Works
-1. Open the web interface in your browser 🌐  
-2. Enter a long URL 📝  
-3. Click **"Shorten"** → get a unique short URL 🎯  
-4. Share the link — redirects instantly to the original URL 🚀  
+1. 🖥️ Start the Server – Run the Go application to launch the Manlynk server.
+2. 🌐 Open Manlynk – Visit http://localhost:3000/ in your web browser.
+3. 📝 Enter Your URL – Paste the long URL you want to shorten.
+4. ⚡ Generate Short Link – Click the "Shorten URL" button and instantly generate your unique short link.
+5. 🔗 Copy, Share & Redirect – Copy your shortened URL and share it anywhere!
+   Anyone who clicks the link will be redirected to the original destination. 🎯
+
+## Simple, fast, and easy URL shortening with Manlynk! 🔗
 
 
